@@ -1,0 +1,3 @@
+PIC= Programa Impresión de Cartas.
+Se están usando listas contiguas para guardar la información de las cartas de manera individual.
+Hasta el momento llevo guardado el valor Nombre y ATK. Estoy teniendo problemas con guardar el valor DEF. 
